@@ -1,0 +1,14 @@
+C:\lexicon_dotnet_nov25\Checkpoint2\Checkpoint2\obj\Debug\net10.0\Checkpoint2.GeneratedMSBuildEditorConfig.editorconfig
+C:\lexicon_dotnet_nov25\Checkpoint2\Checkpoint2\obj\Debug\net10.0\Checkpoint2.AssemblyInfoInputs.cache
+C:\lexicon_dotnet_nov25\Checkpoint2\Checkpoint2\obj\Debug\net10.0\Checkpoint2.AssemblyInfo.cs
+C:\lexicon_dotnet_nov25\Checkpoint2\Checkpoint2\obj\Debug\net10.0\Checkpoint2.csproj.CoreCompileInputs.cache
+C:\lexicon_dotnet_nov25\Checkpoint2\Checkpoint2\bin\Debug\net10.0\Checkpoint2.exe
+C:\lexicon_dotnet_nov25\Checkpoint2\Checkpoint2\bin\Debug\net10.0\Checkpoint2.deps.json
+C:\lexicon_dotnet_nov25\Checkpoint2\Checkpoint2\bin\Debug\net10.0\Checkpoint2.runtimeconfig.json
+C:\lexicon_dotnet_nov25\Checkpoint2\Checkpoint2\bin\Debug\net10.0\Checkpoint2.dll
+C:\lexicon_dotnet_nov25\Checkpoint2\Checkpoint2\bin\Debug\net10.0\Checkpoint2.pdb
+C:\lexicon_dotnet_nov25\Checkpoint2\Checkpoint2\obj\Debug\net10.0\Checkpoint2.dll
+C:\lexicon_dotnet_nov25\Checkpoint2\Checkpoint2\obj\Debug\net10.0\refint\Checkpoint2.dll
+C:\lexicon_dotnet_nov25\Checkpoint2\Checkpoint2\obj\Debug\net10.0\Checkpoint2.pdb
+C:\lexicon_dotnet_nov25\Checkpoint2\Checkpoint2\obj\Debug\net10.0\Checkpoint2.genruntimeconfig.cache
+C:\lexicon_dotnet_nov25\Checkpoint2\Checkpoint2\obj\Debug\net10.0\ref\Checkpoint2.dll
